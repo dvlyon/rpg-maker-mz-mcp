@@ -1,0 +1,2 @@
+Utils.RPGMAKER_NAME = "MZ";
+Utils.RPGMAKER_VERSION = "1.9.0";

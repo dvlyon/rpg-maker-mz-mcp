@@ -1,0 +1,4 @@
+[
+null,
+{"id":1,"displayType":0,"effectName":"HitPhysical","flashTimings":[],"name":"Hit Physical","offsetX":0,"offsetY":0,"rotation":{"x":0,"y":0,"z":0},"scale":100,"soundTimings":[{"frame":0,"se":{"name":"Blow1","pan":0,"pitch":100,"volume":90}}],"speed":100}
+]

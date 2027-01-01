@@ -1,0 +1,5 @@
+[
+null,
+{"id":1,"expanded":true,"name":"Village","order":1,"parentId":0,"scrollX":0,"scrollY":0},
+{"id":2,"expanded":false,"name":"Cave","order":2,"parentId":1,"scrollX":0,"scrollY":0}
+]
